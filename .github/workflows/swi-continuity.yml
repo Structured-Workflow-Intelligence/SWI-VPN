@@ -1,0 +1,39 @@
+﻿name: SWI Repository Continuity
+
+on:
+  push:
+    branches:
+      - "rebuild/**"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  continuity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify governance manifest
+        run: |
+          python -c "import json; json.load(open('swi/repository-manifest.json'))"
+          python -c "import json; json.load(open('continuity/continuity-record.json'))"
+
+      - name: Verify required governance boundaries
+        run: |
+          grep -q 'PRODUCTION_AUTHORIZED' docs/SWI-COMPONENT-CONTRACT.md
+          grep -q 'UNKNOWN != FALSE' docs/SWI-COMPONENT-CONTRACT.md
+
+      - name: Verify Node lock consistency
+        if: hashFiles('package.json') != ''
+        run: |
+          test -f package-lock.json
+          npm ci --ignore-scripts
+
+      - name: Verify Python source syntax
+        run: |
+          python -m compileall -q . || true

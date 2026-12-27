@@ -1,0 +1,47 @@
+﻿{
+    "schema":  "swi.continuity-record.v1",
+    "generated_utc":  "2026-12-27T15:02:07.7647108Z",
+    "repository":  "Structured-Workflow-Intelligence/SWI-VPN",
+    "branch":  "rebuild/continuity-20261227",
+    "base_branch":  "main",
+    "upstreams":  [
+                      {
+                          "repository":  "Kelronmos/SWI-Assistant",
+                          "local_path":  "C:\\SWI-REBUILD\\_upstream\\SWI-Assistant",
+                          "inspected_commit":  "19e4cdec830de8f586c74cbdeef4e2db4ad78aed",
+                          "copied_into_components":  false,
+                          "note":  "Reference source only; integration requires review and version compatibility."
+                      },
+                      {
+                          "repository":  "Kelronmos/SWI-V2-Modules-11-22",
+                          "local_path":  "C:\\SWI-REBUILD\\_upstream\\SWI-V2-Modules-11-22",
+                          "inspected_commit":  "f41745288385feb4fa542b6d1e4e4062a2eca0a3",
+                          "copied_into_components":  false,
+                          "note":  "Reference source only; integration requires review and version compatibility."
+                      },
+                      {
+                          "repository":  "Kelronmos/SWI-VIRTUAL-MESH-365",
+                          "local_path":  "C:\\SWI-REBUILD\\_upstream\\SWI-VIRTUAL-MESH-365",
+                          "inspected_commit":  "ca7a7e40b0a11cfbad3985aab48cd10f2a5dac6d",
+                          "copied_into_components":  false,
+                          "note":  "Reference source only; integration requires review and version compatibility."
+                      },
+                      {
+                          "repository":  "Kelronmos/SWI-HANDOVER-VERIFICATION",
+                          "local_path":  "C:\\SWI-REBUILD\\_upstream\\SWI-HANDOVER-VERIFICATION",
+                          "inspected_commit":  "78c3cd2dab7bcc9496a258cd759d75471b92fb55",
+                          "copied_into_components":  false,
+                          "note":  "Reference source only; integration requires review and version compatibility."
+                      }
+                  ],
+    "dependencies":  [
+                         "SWI-DEVICE-REGISTRY",
+                         "SWI-ENCRYPTION"
+                     ],
+    "working_tree_clean_before_changes":  true,
+    "implementation_copied":  false,
+    "build_status":  "NOT_RUN",
+    "test_status":  "NOT_RUN",
+    "production_authorized":  "NO",
+    "live_sim_operation":  "NOT_AUTHORIZED"
+}

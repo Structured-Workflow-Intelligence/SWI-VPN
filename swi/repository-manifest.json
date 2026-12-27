@@ -1,0 +1,37 @@
+﻿{
+    "schema":  "swi.repository-manifest.v1",
+    "repository":  "Structured-Workflow-Intelligence/SWI-VPN",
+    "component":  "SWI-VPN",
+    "responsibility":  "Network tunnel and access boundary",
+    "dependencies":  [
+                         "SWI-DEVICE-REGISTRY",
+                         "SWI-ENCRYPTION"
+                     ],
+    "upstream_references":  [
+                                "Kelronmos/SWI-Assistant",
+                                "Kelronmos/SWI-V2-Modules-11-22",
+                                "Kelronmos/SWI-VIRTUAL-MESH-365",
+                                "Kelronmos/SWI-HANDOVER-VERIFICATION"
+                            ],
+    "kernel_policy":  {
+                          "execution_by_component":  false,
+                          "microkernel":  "Structural validation boundary",
+                          "kernel":  "Shared governance evaluation contract",
+                          "local_authority_grant":  false
+                      },
+    "invariants":  [
+                       "DATA != EVIDENCE != ADMISSION != AUTHORIZATION != ACTION",
+                       "UNKNOWN != FALSE",
+                       "MATCH != PERMIT != EXECUTE",
+                       "TESTED != PROVEN",
+                       "PROVEN != SEALED",
+                       "SEALED != PRODUCTION_AUTHORIZED",
+                       "CI_GREEN != SWI_AUTHORIZED"
+                   ],
+    "authority":  {
+                      "PRODUCTION_AUTHORIZED":  "NO",
+                      "PROVEN":  "NOT_ESTABLISHED",
+                      "SEALED":  "NO",
+                      "LIVE_SIM_OPERATION":  "NOT_AUTHORIZED"
+                  }
+}
